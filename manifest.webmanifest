@@ -1,0 +1,43 @@
+{
+ "background_color": "#0b3524",
+ "categories": [
+  "education"
+ ],
+ "description": "نسخة عرض تفاعلية من تطبيق ملخصات الطلبة: ملخصات مركّزة واختبارات تفاعلية وأوراق عمل ومحادثة مذاكرة لثلاث مواد تجريبية.",
+ "dir": "rtl",
+ "display": "standalone",
+ "icons": [
+  {
+   "purpose": "any",
+   "sizes": "any",
+   "src": "assets/icon-192.svg",
+   "type": "image/svg+xml"
+  },
+  {
+   "purpose": "any",
+   "sizes": "any",
+   "src": "assets/icon-512.svg",
+   "type": "image/svg+xml"
+  },
+  {
+   "purpose": "maskable",
+   "sizes": "any",
+   "src": "assets/icon-maskable-192.svg",
+   "type": "image/svg+xml"
+  },
+  {
+   "purpose": "maskable",
+   "sizes": "any",
+   "src": "assets/icon-maskable-512.svg",
+   "type": "image/svg+xml"
+  }
+ ],
+ "id": "./",
+ "lang": "ar",
+ "name": "ملخصات الطلبة — نسخة عرض",
+ "orientation": "portrait",
+ "scope": "./",
+ "short_name": "ملخصات الطلبة",
+ "start_url": "./",
+ "theme_color": "#0b3524"
+}
